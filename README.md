@@ -1,6 +1,6 @@
 # ChuuSkill Party Pack
 
-32 skills that make a bot check its work, admit what it doesn't know, and clean up after itself. Two of them are morons.
+33 skills that make a bot check its work, admit what it doesn't know, and clean up after itself. Two of them are morons.
 
 > *mōrós pháos, molybdoûs!*
 
@@ -36,6 +36,7 @@ other, so copying all of them works best. You can also paste one `SKILL.md` into
 - **[phingerprint](skills/phingerprint/SKILL.md)** finds checks that can't fail.
 - **[assay](skills/assay/SKILL.md)** finds something, then settles it.
 - **[chuucheat](skills/chuucheat/SKILL.md)** takes the shortcut and says so.
+- **[somehow](skills/somehow/SKILL.md)** is a moron with serendipity. It trips over the odd thing and writes down how.
 - **[astonish](skills/astonish/SKILL.md)** finds the one true link that surprises.
 - **[chrono](skills/chrono/SKILL.md)** digs through code with no history.
 
@@ -84,7 +85,8 @@ More skills live in their own repos: [LeadKit](https://github.com/Justichuu/lead
 [Swapit](https://github.com/Justichuu/swapit) (find and replace, with a receipt) and
 [Ponytail-Neckbeard](https://github.com/Justichuu/ponytail-neckbeard) (the laziest code that works).
 
-The sources each skill leans on are named inside it. More at [chuumind.com](https://chuumind.com).
+The sources each skill leans on are named inside it. Free under [A License](LICENSE), per the Law of A: any person, any purpose, all of it. Or MIT, if
+you'd rather. More at [chuumind.com](https://chuumind.com).
 
 > "ChuuMind"
 >

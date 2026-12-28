@@ -22,7 +22,7 @@ The master does little itself. It knows the skills and hands the work over.
 
 | Layer | Skills |
 |---|---|
-| Find | [fingerprint](../fingerprint/SKILL.md), [phingerprint](../phingerprint/SKILL.md), [assay](../assay/SKILL.md), [chuucheat](../chuucheat/SKILL.md), [astonish](../astonish/SKILL.md), [chrono](../chrono/SKILL.md) |
+| Find | [fingerprint](../fingerprint/SKILL.md), [phingerprint](../phingerprint/SKILL.md), [assay](../assay/SKILL.md), [chuucheat](../chuucheat/SKILL.md), [astonish](../astonish/SKILL.md), [somehow](../somehow/SKILL.md), [chrono](../chrono/SKILL.md) |
 | Think | [ask](../ask/SKILL.md), [fair](../fair/SKILL.md), [r2r](../r2r/SKILL.md), [stone](../stone/SKILL.md), [tensor](../tensor/SKILL.md), [u](../u/SKILL.md), [deepthink](../deepthink/SKILL.md), [forensic](../forensic/SKILL.md), [mime](../mime/SKILL.md), [human](../human/SKILL.md) |
 | Build | [sniper](../sniper/SKILL.md), [notch](../notch/SKILL.md), [artistic](../artistic/SKILL.md), [jester](../jester/SKILL.md), [chuumerge](../chuumerge/SKILL.md), [squeeze](../squeeze/SKILL.md), [hivemind](../hivemind/SKILL.md) |
 | Check | [method](../method/SKILL.md), [marty](../marty/SKILL.md), [chaos](../chaos/SKILL.md), [hate](../hate/SKILL.md) |
