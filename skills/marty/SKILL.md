@@ -24,6 +24,9 @@ The stupid questions. Ask them first, because everybody else thinks somebody alr
 - What would this look like if it were broken? Does it look like that?
 - Who asked for this, and is it what they asked for?
 
+If a question needs bigger words than these, it isn't stupid enough yet: *I, we, thou, ye, who, what, this, that, is, not.*
+Who is this? What is that? Is this that? Is this not that?
+
 *Fatuus* is the word in *ignis fatuus*, "foolish fire": the light over the swamp that people follow because it looks sure
 of itself. A stupid question is how you find out whether a light is a lamp.
 
