@@ -86,4 +86,10 @@ More skills live in their own repos: [LeadKit](https://github.com/Justichuu/lead
 
 The sources each skill leans on are named inside it. More at [chuumind.com](https://chuumind.com).
 
+> "ChuuMind"
+>
+> "What is it?"
+>
+> "It is."
+
 **ChuuMind Is**
