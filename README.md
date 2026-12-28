@@ -84,4 +84,6 @@ More skills live in their own repos: [LeadKit](https://github.com/Justichuu/lead
 [Swapit](https://github.com/Justichuu/swapit) (find and replace, with a receipt) and
 [Ponytail-Neckbeard](https://github.com/Justichuu/ponytail-neckbeard) (the laziest code that works).
 
-The sources each skill leans on are named inside it. More at [ChuuMind](https://chuumind.com).
+The sources each skill leans on are named inside it. More at [chuumind.com](https://chuumind.com).
+
+**ChuuMind Is**
