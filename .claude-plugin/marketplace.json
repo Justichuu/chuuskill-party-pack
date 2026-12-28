@@ -1,0 +1,13 @@
+{
+  "name": "chuuskill",
+  "owner": {"name": "Justichuu", "url": "https://chuumind.com"},
+  "description": "ChuuSkill Party Pack, from ChuuMind.",
+  "plugins": [
+    {
+      "name": "party",
+      "source": "./",
+      "description": "32 skills for finding, thinking, building, checking and cleaning up. Marty and Luis included.",
+      "homepage": "https://github.com/Justichuu/chuuskill-party-pack"
+    }
+  ]
+}
